@@ -1,6 +1,6 @@
 # Fraser River Chevrolet Buick GMC Ltd.
 
- dealership in Quesnel. AI-readable inventory mirror, about 7 vehicles.
+ dealership in Quesnel. AI-readable inventory mirror, about 6 vehicles.
 
 - Official website: https://www.fraserrivergm.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/fraser-river-chevrolet-buick-gmc-ltd-mirror/used/
